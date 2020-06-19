@@ -73,3 +73,7 @@ Other recyclable items: thyrium bow, thyrium rod
 Material: **Sinisite** (SO+FF) ....... Recycles into: Large sinisite chunk  
 Catalyst: lava bucket ............ Second item: netherrack block  
 Other recyclable items: sinisite bow, sinisite rod  
+
+Note that some items that can be smelted can also be broken down by crafting, smelting, or breaking, possibly with better results.  
+
+_Original text of documentation by akkamaddi, from [Minecraft Forums](https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/wip-mods/1444937-akkamaddis-additions-to-simple-ores-2?comment=358)_
