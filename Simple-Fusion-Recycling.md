@@ -8,7 +8,7 @@ catalyst -- [coal/charcoal]
 [Item] ---> [ore output] <--- [Gravel block]  
 ------------------[Fuel]------------------  
 
-(picture goes here)
+![Fusion recycling recipes](https://raw.githubusercontent.com/Sinhika/Fusion/1.15-revised/images/fusion_sheet.png)  
 
 The majority of items use coal or charcoal as a catalyst. This actually has a history in alchemy, where powdered charcoal was added to powdered metals to remove oxidation. Most items are fused into a gravel block, producing an ore block. Some more valuable materials have different requirements.  
 
@@ -18,13 +18,8 @@ The materials covered are both Vanilla Minecraft materials, and the metals in Si
 
 The list for all items includes when available (and so will not be listed below): helm, chest plate, leggings, boots, sword, pickaxe, axe, shovel, hoe, horse armor (vanilla version).  
 
-Material: **Leather** ................ Recycles into: Coal ore  
-Catalyst: coal / charcoal ........ Second item: gravel block  
-Other recyclable items: ---  
-
-Material: **Wood** ................... Recycles into: Coal ore  
-Catalyst: coal / charcoal ........ Second item: gravel block  
-Other recyclable items: bow, boat, bed, wood door, fishing rod, bookshelf, chest, trapped chest, hay bale, workbench  
+_Note: Leather and Wood recycling removed, because it makes no sense to recycle flammables using an alloy_
+_furnace --Sinhika_  
 
 Material: **Stone** .................. Recycles into: Smooth stone block  
 Catalyst: coal / charcoal ........ Second item: gravel block  
