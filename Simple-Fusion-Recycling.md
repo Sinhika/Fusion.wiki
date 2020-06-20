@@ -12,9 +12,11 @@ catalyst -- [coal/charcoal]
 
 The majority of items use coal or charcoal as a catalyst. This actually has a history in alchemy, where powdered charcoal was added to powdered metals to remove oxidation. Most items are fused into a gravel block, producing an ore block. Some more valuable materials have different requirements.  
 
-For all items, the general rule is that if it contains seven primary materials (iron ingots, diamonds, etc) will produce two ore blocks. In the list below, items in _italics_ produce two recycled items (ore blocks or alloy chunks). IMPORTANT NOTE: If an item produces two ores/ingots when recycled, it requires two input blocks and two catalysts (lava buckets being an exception). So, when recycling a chainmail chestplate, it requires two coal / charcoal lumps and two blocks of gravel.  
+For all items, the general rule is that if it contains seven primary materials (iron ingots, diamonds, etc) will produce two ore blocks. In the list below, items in _italics_ produce two recycled items (ore blocks or alloy chunks). 
 
-The materials covered are both Vanilla Minecraft materials, and the metals in Simple Ores 2. Simple Ores alloys, which do not have ores, recycle into a large chunk (which is smelted into an ingot). ~~Also note that Diamond and Onyx items produce one or two ingots / gems, not ore blocks~~  
+IMPORTANT NOTE for pre-MC 1.14.4 versions: If an item produces two ores/ingots when recycled, it requires two input blocks and two catalysts (lava buckets being an exception). So, when recycling a chainmail chestplate, it requires two coal / charcoal lumps and two blocks of gravel. This is not the case for 1.14.4 and later.  
+
+The materials covered are both Vanilla Minecraft materials, and the metals in Simple Ores 2. Simple Ores alloys, which do not have ores, recycle into a large chunk (which is smelted into an ingot).
 
 The list for all items includes when available (and so will not be listed below): helm, chest plate, leggings, boots, sword, pickaxe, axe, shovel, hoe, horse armor (vanilla version).  
 
