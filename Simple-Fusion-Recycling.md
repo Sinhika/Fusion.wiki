@@ -63,6 +63,10 @@ Material: **Bronze** (SO+FF) ......... Recycles into: Large bronze chunk
 Catalyst: coal / charcoal ........ Second item: gravel block  
 Other recyclable items: ---  
 
+Material: **Steel** (FF) ......... Recycles into: Large steal chunk  
+Catalyst: coal / charcoal ........ Second item: gravel block  
+Other recyclable items: ---  
+
 Material: **Thyrium** (SS+FF) ........ Recycles into: Large thyrium chunk  
 Catalyst: lava bucket ............ Second item: gravel block  
 Other recyclable items: thyrium bow, thyrium rod  
