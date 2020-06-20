@@ -16,7 +16,7 @@ For all items, the general rule is that if it contains seven primary materials (
 
 IMPORTANT NOTE for pre-MC 1.14.4 versions: If an item produces two ores/ingots when recycled, it requires two input blocks and two catalysts (lava buckets being an exception). So, when recycling a chainmail chestplate, it requires two coal / charcoal lumps and two blocks of gravel. This is not the case for 1.14.4 and later.  
 
-The materials covered are both Vanilla Minecraft materials, and the metals in Simple Ores 2. Simple Ores alloys, which do not have ores, recycle into a large chunk (which is smelted into an ingot).
+The materials covered are vanilla Minecraft materials,the metals in Simple Ores2, Fusion metals, and Netherrocks metals. Fusion alloys, which do not have ores, recycle into a large chunk (which is smelted into an ingot).
 
 The list for all items includes when available (and so will not be listed below): helm, chest plate, leggings, boots, sword, pickaxe, axe, shovel, hoe, horse armor (vanilla version).  
 
@@ -70,6 +70,8 @@ Other recyclable items: thyrium bow, thyrium rod
 Material: **Sinisite** (SO+FF) ....... Recycles into: Large sinisite chunk  
 Catalyst: lava bucket ............ Second item: netherrack block  
 Other recyclable items: sinisite bow, sinisite rod  
+
+TODO: add netherrocks recycling info here.  
 
 Note that some items that can be smelted can also be broken down by crafting, smelting, or breaking, possibly with better results.  
 
