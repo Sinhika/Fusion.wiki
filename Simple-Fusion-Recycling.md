@@ -33,11 +33,11 @@ Material: **Stone** .................. Recycles into: Smooth stone block
 Catalyst: coal / charcoal ........ Second item: gravel block  
 Other recyclable items: smelter  
 
-Material: **Iron** (+ Chain armor) ... Recycles into: Iron ore  
+Material: **Iron** (+ Chain armor) ... Recycles into: ~~Iron ore~~ raw iron  
 Catalyst: coal / charcoal ........ Second item: gravel block  
 Other recyclable items: empty bucket, _cauldron_, compass, iron door, flint and steel, empty minecart, hopper,   _minecart & hopper_, hopper, shears, _anvil_ (anvils produce 4 ore)  
 
-Material: **Gold** ................... Recycles into: Gold ore  
+Material: **Gold** ................... Recycles into: ~~Gold ore~~ raw gold  
 Catalyst: coal / charcoal ........ Second item: gravel block  
 Other recyclable items: clock  
 
@@ -45,19 +45,19 @@ Material: **Diamond** ................ Recycles into: Diamond gem
 Catalyst: bucket of lava ......... Second item: coal ore block  
 Other recyclable items: ---  
 
-Material: **Copper** (SO) ............ Recycles into: Copper ore  
+Material: **Copper** (SO) ............ Recycles into: ~~Copper ore~~ raw copper  
 Catalyst: coal / charcoal ........ Second item: gravel block  
 Other recyclable items: copper bucket (also smelt-able in current version), copper door  
 
-Material: **Tin** (SO) ............... Recycles into: Tin ore  
+Material: **Tin** (SO) ............... Recycles into: ~~Tin ore~~ raw tin  
 Catalyst: coal / charcoal ........ Second item: gravel block  
 Other recyclable items: tin shears  
 
-Material: **Mythril** (SO) ........... Recycles into: Mythril ore  
+Material: **Mythril** (SO) ........... Recycles into: ~~Mythril ore~~ raw mythril
 Catalyst: coal / charcoal ........ Second item: gravel block  
 Other recyclable items: mythril bow, mythril rod, mythril furnace  
 
-Material: **Adamantium** (SO) ........ Recycles into: Adamantium ore  
+Material: **Adamantium** (SO) ........ Recycles into: ~~Adamantium ore~~ raw adamantium  
 Catalyst: coal / charcoal ........ Second item: gravel block  
 Other recyclable items: adamantium shears  
 
@@ -69,7 +69,7 @@ Material: **Bronze** (SO+FF) ......... Recycles into: Large bronze chunk
 Catalyst: coal / charcoal ........ Second item: gravel block  
 Other recyclable items: ---  
 
-Material: **Steel** (FF) ......... Recycles into: Large steal chunk  
+Material: **Steel** (FF) ......... Recycles into: Large steel chunk  
 Catalyst: coal / charcoal ........ Second item: gravel block  
 Other recyclable items: ---  
 
@@ -85,31 +85,31 @@ Other recyclable items: sinisite bow, sinisite rod
 Most of the Netherrocks recycling recipes use the following pattern:
 
 catalyst - [Netherquartz]  
-[Item] ---> [ore output] <--- [Netherrack block]  
+[Item] ---> [raw metal/gem output] <--- [Netherrack block]  
 ----------------[Fuel]------------------  
 
 ![Netherrocks recycling recipes](https://raw.githubusercontent.com/Sinhika/Fusion/1.15-revised/images/RecycleNether.png)  
-Material: **Malachite** .............. Recycles into: Malachite Ore  
+Material: **Malachite** .............. Recycles into: ~~Malachite Ore~~ raw malachite  
 Catalyst: Nether quartz .......... Second item: Netherrack block  
 Recyclable items: helm, _chest plate, leggings_, boots, sword, pickaxe, axe, shovel, hoe  
 
-Material: **Argonite** ............... Recycles into: Argonite Ore  
+Material: **Argonite** ............... Recycles into: ~~Argonite Ore~~ raw argonite 
 Catalyst: Nether quartz .......... Second item: Netherrack block  
 Recyclable items: sword, pickaxe, axe, shovel, hoe  
 
-Material: **Ashstone** ............... Recycles into: Ashstone Ore  
+Material: **Ashstone** ............... Recycles into: ~~Ashstone Ore~~ ashstone gem  
 Catalyst: Nether quartz .......... Second item: Netherrack block  
 Recyclable items: sword, pickaxe, axe, shovel, hoe  
 
-Material: **Illumenite** ............. Recycles into: Illumenite Ore  
+Material: **Illumenite** ............. Recycles into: ~~Illumenite Ore~~ raw illumenite  
 Catalyst: Glowstone Dust ......... Second item: Netherrack block  
 Recyclable items: helm, _chest plate, leggings_, boots, sword  
 
-Material: **Dragonstone** ............ Recycles into: Dragonstone Ore  
+Material: **Dragonstone** ............ Recycles into: ~~Dragonstone Ore~~ dragonstone gem  
 Catalyst: Lava Bucket ............ Second item: Netherrack block  
 Recyclable items: helm, _chest plate, leggings_, boots, sword, pickaxe, axe, shovel, hoe  
 
-Material: **Fyrite** ................. Recycles into: Fyrite Ore  
+Material: **Fyrite** ................. Recycles into: ~~Fyrite Ore~~ raw fyrite  
 Catalyst: Nether quartz ............ Second item: Netherrack block  
 Recyclable items: helm, _chest plate, leggings_, boots, sword, pickaxe  
 
