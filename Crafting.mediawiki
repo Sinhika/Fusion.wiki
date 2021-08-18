@@ -1,3 +1,12 @@
 ==Crafting the Fusion Furnace==
 
+
 ==Fusion Furnace Recipes==
+
+===Fusion Furnace Automation Notes===
+
+* Top: inserts into catalyst slot
+* Bottom: extracts from output slot
+* Back, Front: inserts into fuel slot.
+* Left: inserts into left input slot
+* Right: inserts into right input slot
