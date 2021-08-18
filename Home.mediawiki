@@ -25,14 +25,18 @@ As of Minecraft 1.11 versions and later, JEI (Just Enough Items) is fully suppor
 * '''Default Items'''
 ** Steel Chunks/Nugget
 ** Steel Ingot
+** Steel Dust
 * '''Extension Items'''
 ** Added by: '''SimpleOres 2'''
 *** Bronze Ingot
 *** Bronze Chunks/Nugget
+*** Bronze Dust
 *** Thyrium Ingot
 *** Thyrium Chunks/Nugget
+*** Thyrium Dust
 *** Sinisite Ingot
 *** Sinisite Chunks/Nugget
+*** Sinisite Dust
 *** Thyrium Rod
 *** Sinisite Rod
 |
@@ -52,7 +56,7 @@ As of Minecraft 1.11 versions and later, JEI (Just Enough Items) is fully suppor
 * '''Default Armor'''
 ** Steel Armor
 * '''Extension Armor'''
-** Added by: [[SimpleOres 2]]
+** Added by: '''SimpleOres 2'''
 *** Bronze Armor
 *** Thyrium Armor
 *** Sinisite Armor
@@ -60,7 +64,7 @@ As of Minecraft 1.11 versions and later, JEI (Just Enough Items) is fully suppor
 * '''Default Tools'''
 ** Steel Tools
 * '''Extension Tools'''
-** Added by: [[SimpleOres 2]]
+** Added by: '''SimpleOres 2'''
 *** Bronze Tools
 *** Thyrium Tools
 *** Sinisite Tools
