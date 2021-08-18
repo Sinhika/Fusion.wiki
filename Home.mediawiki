@@ -6,30 +6,23 @@ Fusion is the alloy add-on for '''SimpleCore/Simple Ores2'''. It adds steel (and
 
 As of Minecraft 1.11 versions and later, JEI (Just Enough Items) is fully supported for looking up crafting, smelting and fusion furnace recipes. Note: JEI has not yet been released for 1.17.1, so it is not yet supported in Minecraft 1.17.1.
 
-== Downloads ==
-
-'''Fusion''' is currently available from [https://www.curseforge.com/minecraft/mc-mods/fusion/files CurseForge].
-
-For Minecraft Forge 1.16.3 and later, [https://www.curseforge.com/minecraft/mc-mods/simplecore-api SimpleCoreLib] is required.  
-For Minecraft Forge 1.14 through 1.16.1, [https://www.curseforge.com/minecraft/mc-mods/simpleores Simple Ores2] is required; for earlier and later versions, it is optional but recommended.  
-SimpleCore API is no longer required for Minecraft 1.12.2 or earlier.
-
 {| 
-| colspan="2" | <big>'''Fusion'''</big>
+| colspan="2" | <big>'''Added by Fusion'''</big>
 |-
 |  | '''Alloys'''
 |  | '''Blocks'''
 |-
 |
 * '''Default Alloys'''
-** [[Steel Chunks]]
+** Steel - an alloy of iron and carbon (as coal or charcoal).
 * '''Extension Alloys'''
-** Added by: [[SimpleOres 2]]
-*** [[Bronze Chunks]]
-*** [[Thyrium Chunks]]
-*** [[Sinisite Chunks]]
+** Added by: SimpleOres2
+*** Bronze - an alloy of copper and tin.
+*** Thyrium - an alloy of mythril and adamantium.
+*** Sinisite - an alloy of mythril and onyx.
 |
 * '''Default Blocks'''
+** [[Fusion Furnace]]
 ** [[Steel Block]]
 * '''Extension Blocks'''
 ** Added by: [[SimpleOres 2]]
@@ -42,12 +35,16 @@ SimpleCore API is no longer required for Minecraft 1.12.2 or earlier.
 |-
 |
 * '''Default Items'''
+** [[Steel Chunks/Nugget]]
 ** [[Steel Ingot]]
 * '''Extension Items'''
 ** Added by: [[SimpleOres 2]]
 *** [[Bronze Ingot]]
+*** [[Bronze Chunks/Nugget]]
 *** [[Thyrium Ingot]]
+*** [[Thyrium Chunks/Nugget]]
 *** [[Sinisite Ingot]]
+*** [[Sinisite Chunks/Nugget]]
 *** [[Thyrium Rod]]
 *** [[Sinisite Rod]]
 |
@@ -71,8 +68,16 @@ SimpleCore API is no longer required for Minecraft 1.12.2 or earlier.
 *** [[Thyrium Armor]]
 *** [[Sinisite Armor]]
 |
-*[[Fusion Furnace]]
 |}
+Note: former "small chunks" are now nuggets.
+
+== Downloads ==
+
+'''Fusion''' is currently available from [https://www.curseforge.com/minecraft/mc-mods/fusion/files CurseForge].
+
+For Minecraft Forge 1.16.3 and later, [https://www.curseforge.com/minecraft/mc-mods/simplecore-api SimpleCoreLib] is required.  
+For Minecraft Forge 1.14 through 1.16.1, [https://www.curseforge.com/minecraft/mc-mods/simpleores Simple Ores2] is required; for earlier and later versions, it is optional but recommended.  
+SimpleCore API is no longer required for Minecraft 1.12.2 or earlier.
 
 == Credit ==
 
