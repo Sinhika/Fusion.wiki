@@ -9,10 +9,9 @@ As of Minecraft 1.11 versions and later, JEI (Just Enough Items) is fully suppor
 {| 
 | colspan="2" | <big>'''Added by Fusion'''</big>
 |-
-|  | '''Alloys'''
-|  | '''Blocks'''
+| colspan="2" | '''Alloys'''
 |-
-|
+| colspan="2" |
 * '''Default Alloys'''
 ** Steel - an alloy of iron and carbon (as coal or charcoal).
 * '''Extension Alloys'''
@@ -20,18 +19,9 @@ As of Minecraft 1.11 versions and later, JEI (Just Enough Items) is fully suppor
 *** Bronze - an alloy of copper and tin.
 *** Thyrium - an alloy of mythril and adamantium.
 *** Sinisite - an alloy of mythril and onyx.
-|
-* '''Default Blocks'''
-** [[Fusion Furnace]]
-** [[Steel Block]]
-* '''Extension Blocks'''
-** Added by: [[SimpleOres 2]]
-*** [[Bronze Block]]
-*** [[Thyrium Block]]
-*** [[Sinisite Block]]
 |-
 |  | '''Items'''
-|  | '''Tools'''
+|  | '''Blocks'''
 |-
 |
 * '''Default Items'''
@@ -48,16 +38,17 @@ As of Minecraft 1.11 versions and later, JEI (Just Enough Items) is fully suppor
 *** [[Thyrium Rod]]
 *** [[Sinisite Rod]]
 |
-* '''Default Tools'''
-** [[Steel Tools]]
-* '''Extension Tools'''
+* '''Default Blocks'''
+** [[Fusion Furnace]]
+** [[Steel Block]]
+* '''Extension Blocks'''
 ** Added by: [[SimpleOres 2]]
-*** [[Bronze Tools]]
-*** [[Thyrium Tools]]
-*** [[Sinisite Tools]]
+*** [[Bronze Block]]
+*** [[Thyrium Block]]
+*** [[Sinisite Block]]
 |-
 |  | '''Armor'''
-|  | '''Machines'''
+|  | '''Tools'''
 |-
 |
 * '''Default Armor'''
@@ -68,6 +59,13 @@ As of Minecraft 1.11 versions and later, JEI (Just Enough Items) is fully suppor
 *** [[Thyrium Armor]]
 *** [[Sinisite Armor]]
 |
+* '''Default Tools'''
+** [[Steel Tools]]
+* '''Extension Tools'''
+** Added by: [[SimpleOres 2]]
+*** [[Bronze Tools]]
+*** [[Thyrium Tools]]
+*** [[Sinisite Tools]]
 |}
 Note: former "small chunks" are now nuggets.
 
