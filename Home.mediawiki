@@ -22,7 +22,7 @@ As of Minecraft 1.11 versions and later, JEI (Just Enough Items) is fully suppor
 |  | '''Blocks'''
 |-
 |
-[[File:fusion_blocks.jpg||link=https://media.forgecdn.net/attachments/thumbnails/63/967/310/172/]]
+https://media.forgecdn.net/attachments/thumbnails/63/967/310/172/fusion_blocks.jpg
 * '''Default Items'''
 ** Steel Chunks/Nugget
 ** Steel Ingot
