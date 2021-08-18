@@ -6,7 +6,7 @@ Fusion is the alloy add-on for '''SimpleCore/Simple Ores2'''. It adds steel (and
 
 As of Minecraft 1.11 versions and later, JEI (Just Enough Items) is fully supported for looking up crafting, smelting and fusion furnace recipes. Note: JEI has not yet been released for 1.17.1, so it is not yet supported in Minecraft 1.17.1.
 
-Additional documentation can be found at the original fandom.com [https://simpleores.fandom.com/wiki/SimpleOres_Wiki#Fusion SimpleOres Wiki]
+Additional documentation can be found at the original fandom.com [https://simpleores.fandom.com/wiki/SimpleOres_Wiki#Fusion SimpleOres Wiki]. It may or may not be up-to-date.
 
 {| 
 | colspan="2" | <big>'''Added by Fusion'''</big>
