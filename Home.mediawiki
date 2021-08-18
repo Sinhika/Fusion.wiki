@@ -28,8 +28,6 @@ SimpleCore API is no longer required for Minecraft 1.12.2 or earlier.
 *** [[Bronze Chunks]]
 *** [[Thyrium Chunks]]
 *** [[Sinisite Chunks]]
-** Added by: [[Netherrocks]]
-*** None yet.
 |
 * '''Default Blocks'''
 ** [[Steel Block]]
@@ -38,8 +36,6 @@ SimpleCore API is no longer required for Minecraft 1.12.2 or earlier.
 *** [[Bronze Block]]
 *** [[Thyrium Block]]
 *** [[Sinisite Block]]
-** Added by: [[Netherrocks]]
-*** None yet.
 |-
 |  | '''Items'''
 |  | '''Tools'''
@@ -54,8 +50,6 @@ SimpleCore API is no longer required for Minecraft 1.12.2 or earlier.
 *** [[Sinisite Ingot]]
 *** [[Thyrium Rod]]
 *** [[Sinisite Rod]]
-** Added by: [[Netherrocks]]
-*** None yet.
 |
 * '''Default Tools'''
 ** [[Steel Tools]]
@@ -64,8 +58,6 @@ SimpleCore API is no longer required for Minecraft 1.12.2 or earlier.
 *** [[Bronze Tools]]
 *** [[Thyrium Tools]]
 *** [[Sinisite Tools]]
-** Added by: [[Netherrocks]]
-*** None yet.
 |-
 |  | '''Armor'''
 |  | '''Machines'''
@@ -78,8 +70,6 @@ SimpleCore API is no longer required for Minecraft 1.12.2 or earlier.
 *** [[Bronze Armor]]
 *** [[Thyrium Armor]]
 *** [[Sinisite Armor]]
-** Added by: [[Netherrocks]]
-*** None yet.
 |
 *[[Fusion Furnace]]
 |}
