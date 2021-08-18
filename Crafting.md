@@ -1,10 +1,22 @@
 ## Crafting the Fusion Furnace
 
-![Fusion Furnace Recipe](https://raw.githubusercontent.com/Sinhika/Fusion/1.17/images/fusion_furnace_recipe.png)
+<img src="https://raw.githubusercontent.com/Sinhika/Fusion/1.17/images/fusion_furnace_recipe.png" alt="Fusion Furnace Recipe" width="300">
 
 1 furnace + 2 coal + 2 iron + 4 brick blocks -> 1 fusion furnace.
 
 ## Fusion Furnace Recipes
+
+Fusion furnace recipes have the general form of:
+```
+              [catalyst]
+                  V  
+    [input1]->[output]<-[input2]
+
+               [fuel]
+```
+For example, the steel nugget & chunk recipes:  
+<img src="https://raw.githubusercontent.com/Sinhika/Fusion/1.17/images/steel_alloy_recipes.png" height="600">
+
 
 ## Crafting Chunks
 
