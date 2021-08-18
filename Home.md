@@ -14,6 +14,76 @@ For Minecraft Forge 1.16.3 and later, [SimpleCoreLib](https://www.curseforge.com
 For Minecraft Forge 1.14 through 1.16.1, [Simple Ores2](https://www.curseforge.com/minecraft/mc-mods/simpleores) is required; for earlier and later versions, it is optional but recommended.  
 SimpleCore API is no longer required for Minecraft 1.12.2 or earlier.
 
+{| style="width: 1000px; border-color: white;" cellspacing="1" cellpadding="1" align="center"
+| colspan="2" style="text-align:center; background: #F7D358; border-color: white; color: black; height: 40px" | <big>'''[[Fusion]]'''</big>
+|-
+| style="text-align:center; background: lightgrey; border-color: white;" | '''Alloys'''
+| style="text-align:center; background: lightgrey; border-color: white;" | '''Blocks'''
+|-
+|
+* '''Default Alloys'''
+** [[Steel Chunks]]
+* '''Extension Alloys'''
+** Added by: [[SimpleOres 2]]
+*** [[Bronze Chunks]]
+*** [[Thyrium Chunks]]
+*** [[Sinisite Chunks]]
+** Added by: [[Netherrocks]]
+*** None yet.
+|
+* '''Default Blocks'''
+** [[Steel Block]]
+* '''Extension Blocks'''
+** Added by: [[SimpleOres 2]]
+*** [[Bronze Block]]
+*** [[Thyrium Block]]
+*** [[Sinisite Block]]
+** Added by: [[Netherrocks]]
+*** None yet.
+|-
+| style="text-align:center; background: lightgrey; border-color: white;" | '''Items'''
+| style="text-align:center; background: lightgrey; border-color: white;" | '''Tools'''
+|-
+|
+* '''Default Items'''
+** [[Steel Ingot]]
+* '''Extension Items'''
+** Added by: [[SimpleOres 2]]
+*** [[Bronze Ingot]]
+*** [[Thyrium Ingot]]
+*** [[Sinisite Ingot]]
+*** [[Thyrium Rod]]
+*** [[Sinisite Rod]]
+** Added by: [[Netherrocks]]
+*** None yet.
+|
+* '''Default Tools'''
+** [[Steel Tools]]
+* '''Extension Tools'''
+** Added by: [[SimpleOres 2]]
+*** [[Bronze Tools]]
+*** [[Thyrium Tools]]
+*** [[Sinisite Tools]]
+** Added by: [[Netherrocks]]
+*** None yet.
+|-
+| style="text-align:center; background: lightgrey; border-color: white;" | '''Armor'''
+| style="text-align:center; background: lightgrey; border-color: white;" | '''Machines'''
+|-
+|
+* '''Default Armor'''
+** [[Steel Armor]]
+* '''Extension Armor'''
+** Added by: [[SimpleOres 2]]
+*** [[Bronze Armor]]
+*** [[Thyrium Armor]]
+*** [[Sinisite Armor]]
+** Added by: [[Netherrocks]]
+*** None yet.
+|
+*[[Fusion Furnace]]
+|}
+
 ## Credit
 
 The original Fusion mod was entirely developed by AleXndrTheGr8st (aka Skrallexy on Curseforge), and is currently maintained by Sinhika. Since becoming OpenSource there have been some very helpful people who have submitted code that has been used as a basis, whether large or small, for new SimpleOres features. These people (in no particular order) are:
