@@ -17,8 +17,8 @@ SimpleCore API is no longer required for Minecraft 1.12.2 or earlier.
 ## Credit
 
 The original Fusion mod was entirely developed by AleXndrTheGr8st (aka Skrallexy on Curseforge), and is currently maintained by Sinhika. Since becoming OpenSource there have been some very helpful people who have submitted code that has been used as a basis, whether large or small, for new SimpleOres features. These people (in no particular order) are:
-*[http://www.minecraftforum.net/user/2207498-zot201/ zot201] (A HUGE amount of help with the Fusion Furnace).
-*[https://github.com/sadris sadrus] (Help with OreDictionary support for the Fusion Furnace).
+ * [http://www.minecraftforum.net/user/2207498-zot201/ zot201] (A HUGE amount of help with the Fusion Furnace).
+ * [https://github.com/sadris sadrus] (Help with OreDictionary support for the Fusion Furnace).
 
 Also worth mentioning are the dozens of people who assisted with odd bits of code here and there, whether they know it or not. 
 
