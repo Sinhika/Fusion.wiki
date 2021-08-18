@@ -26,9 +26,17 @@ For example, the steel nugget & chunk recipes:
 
 Shorthand representation for the above recipes would be:
 
-coals + iron + coals/gunpowder/redstone (S/M/L) => steel nugget/medium chunk/large chunk.  
+ coals + iron ingot + coals/gunpowder/redstone (S/M/L) => steel nugget/medium chunk/large chunk.  
 or just:  
-coals + iron + coals/gunpowder/redstone  => steel (S/M/L).  
+ coals + iron ingot + coals/gunpowder/redstone (C) => steel (S/M/L).  
+
+### Concise Fusion Alloy Recipe List
+
+ * Steel: coals + iron ingot + coals/gunpowder/redstone (C) => steel (S/M/L)
+ * Bronze: copper ingot + tin ingot + bone meal/gunpowder/redstone dust(C) => bronze (S/M/L)
+ * Thyrium: mythril ingot + adamantium ingot + redstone dust/lapis lazuli/glowstone dust(C) => thyrium (S/M/L)
+ * Sinisite: mythril ingot + onyx gem + glowstone dust/blaze powder/ghast tear(C) => sinisite (S/M/L)
+ * [Fusion Recycling]
 
 
 ## Crafting Chunks
