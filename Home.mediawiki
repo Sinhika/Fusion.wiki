@@ -50,24 +50,28 @@ As of Minecraft 1.11 versions and later, JEI (Just Enough Items) is fully suppor
 *** Sinisite Block
 |-
 |  | '''Armor'''
-|  | '''Tools'''
+|  | '''Tools and Weapons'''
 |-
 |
 * '''Default Armor'''
-** Steel Armor
+** Steel Helmet, Leggings, Chestplate, and Boots
 * '''Extension Armor'''
 ** Added by: '''SimpleOres 2'''
-*** Bronze Armor
-*** Thyrium Armor
-*** Sinisite Armor
+*** Bronze Helmet, Leggings, Chestplate, and Boots
+*** Thyrium Helmet, Leggings, Chestplate, and Boots
+*** Sinisite Helmet, Leggings, Chestplate, and Boots
 |
 * '''Default Tools'''
-** Steel Tools
+** Steel Sword, Pickaxe, Axe, Shovel, and Hoe.
+** Steel Shears
+
 * '''Extension Tools'''
 ** Added by: '''SimpleOres 2'''
-*** Bronze Tools
-*** Thyrium Tools
-*** Sinisite Tools
+*** Bronze Sword, Pickaxe, Axe, Shovel, and Hoe.
+*** Thyrium Sword, Pickaxe, Axe, Shovel, and Hoe.
+*** Thyrium Bow
+*** Sinisite Sword, Pickaxe, Axe, Shovel, and Hoe.
+*** Sinisite Bow
 |}
 Note: former "small chunks" are now nuggets.
 
