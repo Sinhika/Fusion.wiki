@@ -4,6 +4,8 @@
 
 1 furnace + 2 coal + 2 iron + 4 brick blocks -> 1 fusion furnace.
 
+Fusion furnaces take the same fuel that vanilla furnaces do, but cook slower (600 ticks per operation, rather than 200), so they consume more fuel. 
+
 ## Fusion Furnace Recipes
 
 Fusion furnace recipes have the general form of:
@@ -22,7 +24,17 @@ For example, the steel nugget & chunk recipes:
 <tr><td>coal/charcoal + iron + redstone(C) => large steel chunk</td></tr>
 </table>
 
+Shorthand representation for the above recipes would be:
+
+coals + iron + coals/gunpowder/redstone (S/M/L) => steel nugget/medium chunk/large chunk.  
+or just:  
+coals + iron + coals/gunpowder/redstone  => steel (S/M/L).  
+
+
 ## Crafting Chunks
+
+Large chunks can be smelted like raw metal to form metal ingots. (Unlike raw metal, you cannot make storage blocks out of them, yet.)
+Nuggets and medium chunks have to be crafted together into large chunks; they cannot be smelted.
 
 <table>
 <tr><td>
@@ -31,6 +43,7 @@ For example, the steel nugget & chunk recipes:
  <li>5 nuggets + 1 medium chunk -> 1 large chunk<br>
  <li>1 large chunk -> 2 medium chunks  (yes, this is a lossy conversion; intentionally so)<br>
  <li>4 nuggets -> 1 medium chunk
+ <li>9 nuggets -> 1 ingot (as per vanilla).
 </ul>
 </td>
 <td> <img src="https://raw.githubusercontent.com/Sinhika/Fusion/1.17/images/chunk_crafting.png" alt="Crafting Chunks" height=600> </td></tr>
