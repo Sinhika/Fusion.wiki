@@ -11,8 +11,18 @@ As of Minecraft 1.11 versions and later, JEI (Just Enough Items) is fully suppor
 **Fusion** is currently available from [CurseForge](https://www.curseforge.com/minecraft/mc-mods/fusion/files).
 
 For Minecraft Forge 1.16.3 and later, [SimpleCoreLib](https://www.curseforge.com/minecraft/mc-mods/simplecore-api) is required.  
-For Minecraft Forge 1.14 through 1.16.1, [Simple Ores2](https://www.curseforge.com/minecraft/mc-mods/simpleores) is required; for earlier and later versions, it is optional but recommended.
+For Minecraft Forge 1.14 through 1.16.1, [Simple Ores2](https://www.curseforge.com/minecraft/mc-mods/simpleores) is required; for earlier and later versions, it is optional but recommended.  
 SimpleCore API is no longer required for Minecraft 1.12.2 or earlier.
+
+## Credit
+
+The original Fusion mod was entirely developed by AleXndrTheGr8st (aka Skrallexy on Curseforge), and is currently maintained by Sinhika. Since becoming OpenSource there have been some very helpful people who have submitted code that has been used as a basis, whether large or small, for new SimpleOres features. These people (in no particular order) are:
+*[http://www.minecraftforum.net/user/2207498-zot201/ zot201] (A HUGE amount of help with the Fusion Furnace).
+*[https://github.com/sadris sadrus] (Help with OreDictionary support for the Fusion Furnace).
+
+Also worth mentioning are the dozens of people who assisted with odd bits of code here and there, whether they know it or not. 
+
+A huge thank-you is also necessary for all the people who helped with localisation, allowing SimpleOres 2 and its plugins to be used with different languages all over the globe.
 
 
 
