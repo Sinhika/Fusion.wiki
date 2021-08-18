@@ -1,5 +1,8 @@
 ## Crafting the Fusion Furnace
 
+![Fusion Furnace Recipe](https://raw.githubusercontent.com/Sinhika/Fusion/1.17/images/fusion_furnace_recipe.png)
+
+1 furnace + 2 coal + 2 iron + 4 brick blocks -> 1 fusion furnace.
 
 ## Fusion Furnace Recipes
 
