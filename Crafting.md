@@ -36,7 +36,7 @@ or just:
  * Bronze: copper ingot + tin ingot + bone meal/gunpowder/redstone dust(C) => bronze (S/M/L)
  * Thyrium: mythril ingot + adamantium ingot + redstone dust/lapis lazuli/glowstone dust(C) => thyrium (S/M/L)
  * Sinisite: mythril ingot + onyx gem + glowstone dust/blaze powder/ghast tear(C) => sinisite (S/M/L)
- * [Fusion Recycling]
+ * [Fusion Recycling](https://github.com/Sinhika/Fusion/wiki/Simple-Fusion-Recycling)
 
 
 ## Crafting Chunks
