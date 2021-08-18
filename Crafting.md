@@ -14,9 +14,13 @@ Fusion furnace recipes have the general form of:
 
                [fuel]
 ```
-For example, the steel nugget & chunk recipes:  
-<img src="https://raw.githubusercontent.com/Sinhika/Fusion/1.17/images/steel_alloy_recipes.png" height="600">
-
+For example, the steel nugget & chunk recipes:
+<table>  
+<tr><td>coal/charcoal + iron + coal/charcoal(C) => steel nugget</td>
+<td rowspan="3"><img src="https://raw.githubusercontent.com/Sinhika/Fusion/1.17/images/steel_alloy_recipes.png" height="600"></td></tr>
+<tr><td>coal/charcoal + iron + gunpowder(C) => medium steel chunk</td></tr>
+<tr><td>coal/charcoal + iron + redstone(C) => large steel chunk</td></tr>
+</table>
 
 ## Crafting Chunks
 
