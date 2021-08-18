@@ -20,6 +20,7 @@ The original Fusion mod was entirely developed by AleXndrTheGr8st (aka Skrallexy
  * [zot201](http://www.minecraftforum.net/user/2207498-zot201/) - A HUGE amount of help with the Fusion Furnace.
  * [sadrus](https://github.com/sadris) - Help with OreDictionary support for the Fusion Furnace.
  * [akkamaddi](https://www.curseforge.com/members/akkamaddi/projects) - created many, many add-ons for SimpleOres, and whose **Fusion Recycling** add-on is now part of **Fusion** proper.
+ * The Forge Project Discord - invaluable for answering questions about porting code up to the next version of Minecraft.  
 
 Also worth mentioning are the dozens of people who assisted with odd bits of code here and there, whether they know it or not. 
 
