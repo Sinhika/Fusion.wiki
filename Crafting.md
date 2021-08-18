@@ -5,12 +5,17 @@
 
 ## Crafting Chunks
 
-![Crafting Chunks](https://media.forgecdn.net/attachments/389/57/chunk_crafting.png)
-
- * 2 medium chunks + 1 nugget -> 1 large chunk
- * 5 nuggets + 1 medium chunk -> 1 large chunk
- * 1 large chunk -> 2 medium chunks  (yes, this is a lossy conversion; intentionally so)
- * 4 nuggets -> 1 medium chunk
+<table>
+<tr><td>
+<ul>
+ <li>2 medium chunks + 1 nugget -> 1 large chunk<br>
+ <li>5 nuggets + 1 medium chunk -> 1 large chunk<br>
+ <li>1 large chunk -> 2 medium chunks  (yes, this is a lossy conversion; intentionally so)<br>
+ <li>4 nuggets -> 1 medium chunk
+</ul>
+</td>
+<td> <img src="https://raw.githubusercontent.com/Sinhika/Fusion/1.17/images/chunk_crafting.png" alt="Crafting Chunks" height=600> </td></tr>
+</table>
 
 ## Fusion Furnace Automation Notes
 
