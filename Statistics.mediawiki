@@ -26,6 +26,15 @@ Mining levels: N/A=no pick needed, 0=wooden pick, 1=stone pick, 2=iron pick, 3=d
 | Thyrium || 3 || 2000 || 22 || 6 || 28 || thyrium ingot
 |}
 
+==Bows==
+{|
+! Material !! Uses !! Special Features !! Repair Material
+|-
+| Sinisite || 1200 || Power 3, Punch 1 || sinisite rod
+|-
+| Thyrium || 900 || Power 2 || thyrium rod
+|}
+
 ==Armor==
 {|
 ! !! !! !! !! colspan="4" | Defense
