@@ -10,8 +10,8 @@
 |-
 | Thyrium || 2 || 7 || 12 || N/A || itself
 |}
-Raw metal blocks, bars, bricks, stairs, doors and brick slabs generally have the same stats as metal blocks.
-Mining levels: N/A=no pick needed, 0=wooden pick, 1=stone pick, 2=iron pick, 3=diamond pick 4+=modded picks.  
+Raw metal blocks, bars, bricks, stairs, doors and brick slabs generally have the same stats as metal blocks.  
+Mining levels: N/A=no pick needed, 0=wooden pick, 1=stone pick, 2=iron pick, 3=diamond pick 4=netherite pick, 5+=modded picks.  
 
 ==Tools==
 {|
