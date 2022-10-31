@@ -10,7 +10,7 @@ Additional documentation can be found at the original fandom.com [https://simple
 
 == Downloads ==
 
-'''Fusion''' is currently available from [https://www.curseforge.com/minecraft/mc-mods/fusion/files CurseForge].
+'''Fusion''' is currently available from [https://www.curseforge.com/minecraft/mc-mods/fusion/files CurseForge] and [https://modrinth.com/mod/fusion Modrinth].
 
 For Minecraft Forge 1.16.3 and later, [https://www.curseforge.com/minecraft/mc-mods/simplecore-api SimpleCoreLib] is required.  
 For Minecraft Forge 1.14 through 1.16.1, [https://www.curseforge.com/minecraft/mc-mods/simpleores Simple Ores2] is required; for earlier and later versions, it is optional but recommended.  
